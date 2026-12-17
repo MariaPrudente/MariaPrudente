@@ -1,8 +1,7 @@
 <img width="100%" src="./noite.svg" alt="Oi, eu sou a Duda! Maria Eduarda Prudente Castro • Ciência de Dados e Inteligência Artificial">
 
 <p align="center">
-  🎓 Estudante de Ciência de Dados e Inteligência Artificial na <strong>PUC-Campinas</strong><br>
-  Gosto de investigar perguntas com SQL e mostrar o que descobri no Power BI.
+  🎓 Estudante de Ciência de Dados e Inteligência Artificial na <strong>PUC-Campinas</strong>
 </p>
 
 <div align="center">
