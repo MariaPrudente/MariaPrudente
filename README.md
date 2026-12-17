@@ -1,17 +1,11 @@
+<img width="100%" src="./noite.svg" alt="Oi, eu sou a Duda! Maria Eduarda Prudente Castro • Ciência de Dados e Inteligência Artificial">
+
+<p align="center">
+  🎓 Estudante de Ciência de Dados e Inteligência Artificial na <strong>PUC-Campinas</strong><br>
+  Gosto de investigar perguntas com SQL e mostrar o que descobri no Power BI.
+</p>
+
 <div align="center">
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090810,55:501E94,100:A66AFF&amp;height=105&amp;section=header" alt="">
-
-  <img width="540" src="https://readme-typing-svg.demolab.com?font=Outfit&amp;weight=600&amp;size=34&amp;duration=2300&amp;pause=4000&amp;color=9354E8&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=65&amp;lines=Oi%2C+eu+sou+a+Duda%21+%E2%99%A1&amp;repeat=false" alt="Oi, eu sou a Duda! ♡">
-
-  <br>
-  <strong>Maria Eduarda Prudente Castro</strong>
-  <br>
-  Estudante de Ciência de Dados e Inteligência Artificial
-  <br>
-  <sub>PUC-Campinas</sub>
-
-  <br><br>
 
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL">&nbsp;&nbsp;&nbsp;
@@ -22,10 +16,15 @@
   <br>
   <sub>Python &nbsp; · &nbsp; SQL &nbsp; · &nbsp; HTML &nbsp; · &nbsp; C &nbsp; · &nbsp; Power BI</sub>
 
-  <br><br>
-
-  <a href="https://www.linkedin.com/in/maria-eduarda-prudente-castro/"><img src="https://img.shields.io/badge/LinkedIn-682BBF?style=for-the-badge" alt="LinkedIn de Maria Eduarda"></a>
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:A66AFF,55:501E94,100:090810&amp;height=80&amp;section=footer" alt="">
-
 </div>
+
+### 🔭 Projeto em destaque
+
+**[MIRA Evolution ↗](https://github.com/MIRA-Data-Intelligent-Solutions/mira-desenvolvimento-profissional)** &nbsp; · &nbsp; Projeto em equipe
+
+Quanto cada pessoa avançou nos cursos este mês? No MIRA, ajudei a responder essa pergunta criando o histórico de progresso no **MySQL** e colaborando na integração com a **API**. Assim, os gestores podem comparar períodos e acompanhar a evolução da equipe.
+
+<p align="center">
+  <a href="https://github.com/MIRA-Data-Intelligent-Solutions/mira-desenvolvimento-profissional"><img src="https://img.shields.io/badge/Ver_o_MIRA-6737B8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver o MIRA no GitHub"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/maria-eduarda-prudente-castro/"><img src="https://img.shields.io/badge/LinkedIn-301C50?style=for-the-badge" alt="Meu LinkedIn"></a>
+</p>

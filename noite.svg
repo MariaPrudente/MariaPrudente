@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" width="960" height="272">
+<defs>
+<linearGradient id="bg" x2="1" y2=".32"><stop stop-color="#0e0a20"/><stop offset=".62" stop-color="#26134b"/><stop offset="1" stop-color="#693ea7"/></linearGradient>
+<linearGradient id="l" x2="0" y2="1"><stop stop-color="#caadff"/><stop offset="1" stop-color="#8561db"/></linearGradient>
+<path id="s" d="M0 -10 Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10" fill="#ffe1fe"/>
+<clipPath id="c"><rect width="960" height="272" rx="24"/></clipPath>
+<style>@media (prefers-reduced-motion:no-preference){.stars{animation:pulse 3s infinite alternate}.heart{animation:float 2s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.45}to{opacity:1}}@keyframes float{to{transform:translateY(-8px)}}}</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="960" height="272" fill="url(#bg)"/>
+<circle cx="790" cy="132" r="145" fill="#c69bff" opacity=".08"/>
+<circle cx="790" cy="132" r="115" fill="#daafff" opacity=".11"/>
+<circle cx="790" cy="132" r="90" fill="#ead6ff"/>
+<g class="stars">
+<use href="#s" x="638" y="104"/><use href="#s" x="674" y="47"/><use href="#s" x="913" y="86"/><use href="#s" x="526" y="55"/><use href="#s" x="638" y="194"/>
+<path d="M27 67h1m335 -34h1m205 11h2m-20 91h2m79 -72h1m34 64h2m-68 83h1m136 -183h1m124 10h1m37 101h2m28 -84h1M414 213h1" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M0 249 Q261 210 499 246 T960 163V272H0" fill="#633aa4" opacity=".7"/>
+<path d="M0 259 Q300 239 495 259 T960 196V272H0" fill="#100a22"/>
+<g font-family="Arial, sans-serif">
+<text x="57" y="64" font-size="16" letter-spacing="4" fill="#d5adff" font-weight="bold">MARIA EDUARDA PRUDENTE CASTRO</text>
+<text x="53" y="146" fill="#fff9ff" font-size="64" font-weight="bold" letter-spacing="-3">Oi, eu sou a <tspan fill="#d6a4ff">Duda!</tspan></text>
+<text x="57" y="194" fill="#eadbff" font-size="23">Ciência de Dados e Inteligência Artificial</text>
+</g>
+<path d="M825 215Q903 235 888 188Q878 162 909 162" fill="none" stroke="#180f2e" stroke-width="19" stroke-linecap="round"/>
+<path d="M725 220Q716 191 732 167Q709 147 728 87Q731 78 762 105Q789 97 809 105Q838 78 841 90Q858 145 837 166Q855 196 848 220Z" fill="#180f2e"/>
+<path fill="#bc85e9" d="M731 116l3 -18 16 12m73 0l12 -12 2 19"/>
+<g fill="#ffdf99"><ellipse cx="759" cy="136" rx="5" ry="8"/><ellipse cx="811" cy="136" rx="5" ry="8"/></g>
+<path d="M781 141h8l-4 5Z" fill="#ffadcb"/>
+<path d="M752 147h-33m33 6l-31 6m97 -12h33m-33 6l31 6" stroke="#c1a2f1" stroke-width="2"/>
+<path d="M693 161H818Q824 161 825 167L836 226H700L687 168Q686 161 693 161Z" fill="url(#l)" stroke="#39215b" stroke-width="3"/>
+<rect x="699" y="224" width="162" height="7" rx="3" fill="#e3caff"/>
+<text x="760" y="201" text-anchor="middle" font-size="23" font-weight="bold" font-family="monospace" fill="#301557">&lt;/&gt;</text>
+<path class="heart" d="M860 65q-20 -15 -13 -22q6 -5 13 2q7 -7 13 -2q7 7 -13 22" fill="#ffabd5"/>
+</g></svg>
